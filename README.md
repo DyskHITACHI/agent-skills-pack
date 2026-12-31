@@ -1,16 +1,17 @@
 # agent-skills-pack
 
+**English** · [Polski](README.pl.md)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-22C55E.svg)](LICENSE)
 [![CI](https://github.com/DyskHITACHI/agent-skills-pack/actions/workflows/ci.yml/badge.svg)](https://github.com/DyskHITACHI/agent-skills-pack/actions/workflows/ci.yml)
 
-**Original, self-hosted AI coding agent skills (`SKILL.md`)** for Claude Code, Codex, and compatible agents — focused on **3D printing automation (Anycubic Kobra S1 + ACE Pro)**, **token-saving local FTS5 video RAG**, **multi-account Google Colab GPU offloading**, **FFmpeg media processing**, and **Proxmox Wake-on-LAN**.
-
-> **Language:** English | [Polski (README.pl.md)](README.pl.md)
+Copy the folder for the task you need into your agent’s skills directory. Each guide lists what to check before you run a command.
 
 ## Included Original Skills
 
 | Skill | Purpose |
 | :--- | :--- |
+| [`room-to-3d`](skills/room-to-3d/SKILL.md) | Choose between room reconstruction, furniture generation, Blender editing and [GLB preview](https://dyskhitachi.github.io/kobra-s1-toolkit/) |
 | [`scan-to-cad`](skills/scan-to-cad/SKILL.md) | Measured Fusion and Blender workflows, mesh validation, model search and PBR licensing |
 | [`kobra-s1`](skills/kobra-s1/SKILL.md) | Workflows for Anycubic Kobra S1 + ACE Pro, Moonraker CLI, headless slicing, chamber & FEA simulation |
 | [`ks1-ace-print`](skills/ks1-ace-print/SKILL.md) | Live ACE Pro slot verification (`mmu.gate_status`), headless multi-slot slicing, bed camera check, safe print start |

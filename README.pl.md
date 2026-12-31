@@ -1,10 +1,10 @@
 # agent-skills-pack
 
-Zestaw własnych, oryginalnych **wtyczek / skilli (`SKILL.md`)** dla agentów AI (Claude Code, Codex i kompatybilnych) — automatyzacja druku 3D (**Anycubic Kobra S1 + ACE Pro**), oszczędzające tokeny wyszukiwanie **SQLite FTS5 (`video-kb`)**, offload GPU **Google Colab (`colab-operator`)**, bezpieczne przetwarzanie **FFmpeg** oraz **Wake-on-LAN dla Proxmox**.
+[English](README.md) · **Polski**
 
-Wszystkie adresy IP, MAC i ścieżki zostały zastąpione neutralnymi placeholderami.
+Wybierz zadanie i skopiuj jego folder do katalogu skilli agenta. W instrukcjach znajdziesz kroki i warunki, które warto sprawdzić przed uruchomieniem poleceń.
 
-> **Język:** [English (README.md)](README.md) | Polski
+[Room to 3D](skills/room-to-3d/SKILL.md) opisuje pięć narzędzi do pracy z wnętrzami. [Otwórz przykładową scenę](https://dyskhitachi.github.io/kobra-s1-toolkit/?lang=pl).
 
 ## Od skanu do CAD
 
