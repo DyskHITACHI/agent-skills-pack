@@ -7,6 +7,18 @@
 
 Copy the folder for the task you need into your agent’s skills directory. Each guide lists what to check before you run a command.
 
+**I’m actively developing this project.** [Send me a question, bug report or idea](https://github.com/DyskHITACHI/agent-skills-pack/issues/new?template=help.md) in English or Polish. Include the version, steps and expected result. Remove keys, addresses and personal details. [Report vulnerabilities privately](https://github.com/DyskHITACHI/agent-skills-pack/security/advisories/new).
+
+## What you can do
+
+Start with one skill. For example, ask `scan-to-cad` which measurements are missing for a bracket. Compare its checklist with the real part before modeling. A workshop could adapt the checklist into a shared review routine.
+
+| Problem | What to check |
+| --- | --- |
+| Skill missing | Keep the folder name and SKILL.md together. Check the client’s skill directory and start a new session. |
+| Command unavailable | Check the required companion program separately. Copying instructions does not install binaries. |
+| Example address fails | Replace documentation placeholders locally. Keep credentials outside the skill. |
+
 ## Included Original Skills
 
 | Skill | Purpose |
