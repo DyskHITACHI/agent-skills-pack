@@ -4,6 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-22C55E.svg)](LICENSE)
 [![CI](https://github.com/DyskHITACHI/agent-skills-pack/actions/workflows/ci.yml/badge.svg)](https://github.com/DyskHITACHI/agent-skills-pack/actions/workflows/ci.yml)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/DyskHITACHI/agent-skills-pack/badge)](https://scorecard.dev/viewer/?uri=github.com/DyskHITACHI/agent-skills-pack)
 
 Copy the folder for the task you need into your agent’s skills directory. Each guide lists what to check before you run a command.
 
